@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.13",
-  "notice": "같은 Windows 계정에서는 실행 파일을 옮기거나 업데이트해도 기존 공구와 PC 연결 정보를 함께 사용합니다. 구버전 사용자는 기존 자료 폴더 옆에서 처음 실행해 주세요. 긴급보수 아이콘이 업데이트 후에도 유지됩니다. 자주 쓰는 엑셀과 저장 폴더를 수량 화면에서 바로 선택할 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.13-onefile/gongsa-note-repair.exe",
-  "sha256": "2aebfe35f7efeb8a011be58d4d2977f6278b7089e41647dcf8ad3671524a96ae",
-  "size": 68170642,
+  "latest_version": "0.1.22",
+  "notice": "공구 관리에서 공구를 체크하고 ‘공사 생성·확정’을 누르면 설계·착공 서류와 수정용 파일을 저장하고 남은 공구 목록으로 돌아옵니다. 설계 금액은 만 원 단위로 맞추고, 업체용은 낙찰률 95% 적용 후 다시 만 원 단위로 맞춥니다. 처음 사용할 때 업체명과 저장 위치를 지정하고 승락사항과 통합 서약서가 없으면 등록해 주세요. 긴급보수 전용 .gsrepair 파일로 설계를 이어갈 수 있습니다. 설계서 일괄 저장은 빨간색, 엑셀 내보내기는 초록색으로 표시합니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.22-onefile/gongsa-note-repair.exe",
+  "sha256": "6f90ca0f61063b847e6affe5520d140b89e3f23770ee39284bae628a93feabc7",
+  "size": 68430853,
   "signing_key": "repair-01",
-  "signature": "9xEV84uwd3SXjTnJUImXYzs8wSZvVYEefMd+L2JabotBM9fVloEEnvtvUi/qUE7MMXnbVB+vnGK/z+Rns1bhBQ=="
+  "signature": "EYgpt39oO6ibiO8byG5fywF9pnwYRMsrwvtLWxtthoLfnVQaNUsDrQKgBSDiXPaVUtrgA57j5vt6UUd2ZIK4BQ=="
 }
