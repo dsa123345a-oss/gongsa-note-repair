@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.8",
-  "notice": "위치도·주소 확인, 업무 관리실 승인과 사용 기록, 직접 저장한 수량산출서 전송, 관리자 대화와 긴급보수 전용 업데이트",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.8-onefile/gongsa-note-repair.exe",
-  "sha256": "80e47798cbb2d7a4b3bc092b4d83a6e657ab22b5b0178bbf36b590a9e41fcdef",
-  "size": 67949230,
+  "latest_version": "0.1.9",
+  "notice": "PC 승인 후 별도 인증키 등록 없이 주소 확인과 사진대지 위치도 자동 삽입. 조회 주소는 업무 관리실을 거쳐 VWorld로 전달됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.9-onefile/gongsa-note-repair.exe",
+  "sha256": "6858bae679a380421b42c579e4175017c188cef914ff424ef74bb31025c60113",
+  "size": 67952325,
   "signing_key": "repair-01",
-  "signature": "wj4Hdy+lcCYdXYqpJ4TUeq5g1hDnDk7QyoEo9UElOamgaGJADnNmlk0c1/Xa5Ys616NOJfm7obJkL4dm2roGDw=="
+  "signature": "4cLpfxr6WD2vCC5z6tFtSjhOebtk0jRjqoa8s5YW3nytymnjj2m0AK20nXe6SmU0Aqq1A8ttrPEyu2VQtHV8AQ=="
 }
