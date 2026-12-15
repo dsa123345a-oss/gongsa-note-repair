@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.11",
-  "notice": "보조기층의 자동 쇄석골재 규격을 #57, 25mm로 표시합니다. 같은 공구의 FRP 보호통 자재와 규격을 확인하고 STS 밸브소켓 D32, PE 이경소켓 D32 분기 규격을 현재 단가 DB에 연결합니다. 기존 40mm 산출서는 그대로 유지합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.11-onefile/gongsa-note-repair.exe",
-  "sha256": "72c05e2019c9376e2c9cf72dc0334313820237c459fd3c0e76c12a7be0d430b4",
-  "size": 67958837,
+  "latest_version": "0.1.12",
+  "notice": "긴급보수 전용 아이콘을 적용하고 이름 수정 화면의 안내 문구를 정리했습니다. 처음 등록하거나 승인 재신청 시 PC 등록과 산출서 자동 전송 안내를 펼쳐 볼 수 있습니다. 승인·전송 방식과 공사비 계산은 그대로입니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.12-onefile/gongsa-note-repair.exe",
+  "sha256": "2499ec6fdab94e594877ccbac60ae971543f5fd00bd498bd95580c19de0ffffe",
+  "size": 68164658,
   "signing_key": "repair-01",
-  "signature": "Bsqn6LcH0XZsDu+/WTK2u8TNOZUonHTT6yVUs/cvBhQqn0ky5t4ERCx3mfnqpnjXpvafGWpbeW020W1nV5bQDw=="
+  "signature": "F3+jhFdcP3JzvU8Xl33iSBGNJ46zDY20zfysp0QgFPEY2LSckhKtJfizLn2vtV307SxhQd6M+XpmH7vq/zSqBg=="
 }
