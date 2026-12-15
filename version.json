@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.22",
-  "notice": "공구 관리에서 공구를 체크하고 ‘공사 생성·확정’을 누르면 설계·착공 서류와 수정용 파일을 저장하고 남은 공구 목록으로 돌아옵니다. 설계 금액은 만 원 단위로 맞추고, 업체용은 낙찰률 95% 적용 후 다시 만 원 단위로 맞춥니다. 처음 사용할 때 업체명과 저장 위치를 지정하고 승락사항과 통합 서약서가 없으면 등록해 주세요. 긴급보수 전용 .gsrepair 파일로 설계를 이어갈 수 있습니다. 설계서 일괄 저장은 빨간색, 엑셀 내보내기는 초록색으로 표시합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.22-onefile/gongsa-note-repair.exe",
-  "sha256": "6f90ca0f61063b847e6affe5520d140b89e3f23770ee39284bae628a93feabc7",
-  "size": 68430853,
+  "latest_version": "0.1.24",
+  "notice": "공사노트 EST의 노란 안내줄에서 ‘EST 사용법 선택’을 눌러 필요한 작업을 고르세요. 공구 추가·제외, 수량·단가 확인, 폐기물처리비, 설계 검증, 공사비 역산, 낙찰률 95%와 두 번째 자리맞춤, 서류 저장까지 단계별로 안내합니다. 500만 원 이상인 공사도 생성할 수 있습니다. 설계 검증 창을 닫을 때 발생하던 오류를 수정했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.24-onefile/gongsa-note-repair.exe",
+  "sha256": "859b29250697c25a279cdb5d459a4b4feb8099ee1782b4eb93db4ecb2b52511c",
+  "size": 68444689,
   "signing_key": "repair-01",
-  "signature": "EYgpt39oO6ibiO8byG5fywF9pnwYRMsrwvtLWxtthoLfnVQaNUsDrQKgBSDiXPaVUtrgA57j5vt6UUd2ZIK4BQ=="
+  "signature": "j4F5H/A42z+RjGAMAwyoqysGKD0X/eIBu+QXaDi65kZ1/uiG241FJ5N3QanbRDkJQbs5jsNPD3jqOaP177WOAQ=="
 }
