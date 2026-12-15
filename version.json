@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.9",
-  "notice": "PC 승인 후 별도 인증키 등록 없이 주소 확인과 사진대지 위치도 자동 삽입. 조회 주소는 업무 관리실을 거쳐 VWorld로 전달됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.9-onefile/gongsa-note-repair.exe",
-  "sha256": "6858bae679a380421b42c579e4175017c188cef914ff424ef74bb31025c60113",
-  "size": 67952325,
+  "latest_version": "0.1.10",
+  "notice": "공구 관리를 날짜별로 나눴습니다. 대기 공구는 처음 만든 날, 확정 공사는 최초 확정일을 펼쳐 찾아보세요. 날짜를 접어도 체크한 공구와 내역 순서는 유지됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.10-onefile/gongsa-note-repair.exe",
+  "sha256": "669e20457b016e0203600937d9c861a64070cc868d8b4685129196ae731df110",
+  "size": 67955361,
   "signing_key": "repair-01",
-  "signature": "4cLpfxr6WD2vCC5z6tFtSjhOebtk0jRjqoa8s5YW3nytymnjj2m0AK20nXe6SmU0Aqq1A8ttrPEyu2VQtHV8AQ=="
+  "signature": "MUhW6Zo8A2l1mLR7L7qKWhI4EAcgDznAwHyuuRX64p+FUTeiHizZ5JxK10E1mYkNnAkh7MvZJNDkmqM03I7UAQ=="
 }
