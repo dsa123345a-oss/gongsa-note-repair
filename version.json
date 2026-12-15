@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.12",
-  "notice": "긴급보수 전용 아이콘을 적용하고 이름 수정 화면의 안내 문구를 정리했습니다. 처음 등록하거나 승인 재신청 시 PC 등록과 산출서 자동 전송 안내를 펼쳐 볼 수 있습니다. 승인·전송 방식과 공사비 계산은 그대로입니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.12-onefile/gongsa-note-repair.exe",
-  "sha256": "2499ec6fdab94e594877ccbac60ae971543f5fd00bd498bd95580c19de0ffffe",
-  "size": 68164658,
+  "latest_version": "0.1.13",
+  "notice": "같은 Windows 계정에서는 실행 파일을 옮기거나 업데이트해도 기존 공구와 PC 연결 정보를 함께 사용합니다. 구버전 사용자는 기존 자료 폴더 옆에서 처음 실행해 주세요. 긴급보수 아이콘이 업데이트 후에도 유지됩니다. 자주 쓰는 엑셀과 저장 폴더를 수량 화면에서 바로 선택할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.13-onefile/gongsa-note-repair.exe",
+  "sha256": "2aebfe35f7efeb8a011be58d4d2977f6278b7089e41647dcf8ad3671524a96ae",
+  "size": 68170642,
   "signing_key": "repair-01",
-  "signature": "F3+jhFdcP3JzvU8Xl33iSBGNJ46zDY20zfysp0QgFPEY2LSckhKtJfizLn2vtV307SxhQd6M+XpmH7vq/zSqBg=="
+  "signature": "9xEV84uwd3SXjTnJUImXYzs8wSZvVYEefMd+L2JabotBM9fVloEEnvtvUi/qUE7MMXnbVB+vnGK/z+Rns1bhBQ=="
 }
