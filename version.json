@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.31",
-  "notice": "공구 관리에서 여러 공사의 현장을 골라 사진대지 한글 파일을 한 번에 저장할 수 있습니다. 수량산출서가 없어도 사진대지를 먼저 만들고 나중에 공구 목록에서 수량을 작성할 수 있습니다. 급수관, 배수관, 급수설비 교체 버튼으로 민원내용을 채우고 직접 수정할 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.31-onefile/gongsa-note-repair.exe",
-  "sha256": "b0784f22cc00ba3ea2bf8ee116977a4c853361bffcc2b1ced709fb47c17b967d",
-  "size": 68471881,
+  "latest_version": "0.1.32",
+  "notice": "회사 PC의 Windows 인증서 설정으로 승인, 업무 관리실, 대화, 위치도, AI 분석과 자동 업데이트 연결을 확인합니다. 승인이 연결되지 않으면 실패 단계와 오류 코드를 표시합니다. HTTPS와 업데이트 서명 검증은 유지됩니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.32-onefile/gongsa-note-repair.exe",
+  "sha256": "4ee5827e7844a59da7b3173748837bd09f2c10f2e2ee9a37c0aa44e0f0819ac5",
+  "size": 68504421,
   "signing_key": "repair-01",
-  "signature": "IJQPGbV9M78uyQGqZ2niXNTHC+kniuW/X/rgvgTE5xtLEERbtGjHiuGmJNBZCJshbLSG6ykIEo3MEOr64/o/Dw=="
+  "signature": "ikgv/uJyWObiq3WOj65xoDSEUJ4lC8ftv182r3N351Bv8rw2/tTbhyhvmGlhNJSfU1jQYApPgZK9n93PIwT+Cg=="
 }
