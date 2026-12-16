@@ -1,10 +1,10 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.28",
-  "notice": "공구 목록에서 체크한 순서대로 번호를 붙이고, ☰를 끌어 순서를 바꿀 수 있습니다. 완료된 공사는 공사명과 금액만 표시되며, 펼쳐서 필요한 공구만 목록에 복사할 수 있습니다. EST에서 엑셀, 설계서, 전체 공사 폴더를 바로 저장할 수 있습니다. 원가계산서 엑셀의 13번 비목을 한 줄로 표시합니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.28-onefile/gongsa-note-repair.exe",
-  "sha256": "01b734e38a822086e343c928f1cc6c1f810e7da6f95cd696269992e423416720",
-  "size": 68459523,
+  "latest_version": "0.1.31",
+  "notice": "공구 관리에서 여러 공사의 현장을 골라 사진대지 한글 파일을 한 번에 저장할 수 있습니다. 수량산출서가 없어도 사진대지를 먼저 만들고 나중에 공구 목록에서 수량을 작성할 수 있습니다. 급수관, 배수관, 급수설비 교체 버튼으로 민원내용을 채우고 직접 수정할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.31-onefile/gongsa-note-repair.exe",
+  "sha256": "b0784f22cc00ba3ea2bf8ee116977a4c853361bffcc2b1ced709fb47c17b967d",
+  "size": 68471881,
   "signing_key": "repair-01",
-  "signature": "Ereql/MSRZE4eB7EZFRiOK6gT7dH4dkQ8erGjp0doIMEfJObQ9MO30NfnKimM77W8VYLwECD7j6zRrDSckqjAA=="
+  "signature": "IJQPGbV9M78uyQGqZ2niXNTHC+kniuW/X/rgvgTE5xtLEERbtGjHiuGmJNBZCJshbLSG6ykIEo3MEOr64/o/Dw=="
 }
