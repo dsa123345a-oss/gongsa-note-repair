@@ -1,11 +1,1 @@
-{
-  "product": "gongsa-note-repair",
-  "latest_version": "0.2.5",
-  "notice": "공사 생성·확정 때마다 업체명을 확인합니다. 저장 위치는 변경으로, 등록한 공통 양식은 교체로 바꿀 수 있습니다. 서류로 출력할 때 급수설비 표기를 바로잡았습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.5-onefile/gongsa-note-repair.exe",
-  "sha256": "0dc1fbf85d43e43317589f074066a07ef72d7601db71b04bb11d5bc533d80744",
-  "size": 58075295,
-  "signing_key": "repair-01",
-  "distribution": "setup-v1",
-  "signature": "lNno5piRR1cJJZgYUfGl4BUPLdiwlRWkUIUKKtKJPvU5CMgozlzh6VYANUJp0k2L9CN8mJX13dC48vJoPgSoAQ=="
-}
+{"product": "gongsa-note-repair", "latest_version": "0.2.6", "notice": "승락사항(HWP)과 울진군 통합 서약서(HWPX)를 기본으로 제공합니다. 이전 기본 서약서는 업데이트 후 새로 만드는 착공 서류에서 ‘광주시에 보고’가 ‘울진군에 보고’로 바뀝니다. 별도로 수정한 양식과 이미 만든 공사 폴더는 유지됩니다.", "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.6-onefile/gongsa-note-repair.exe", "sha256": "3085f3c7fa8922e161069435576fed194fcbcbc347fac68b61e47a00bec0ebf5", "size": 58202909, "signing_key": "repair-01", "distribution": "setup-v1", "signature": "+FUen2a1ViOQQgmy/nVMfSStThv/UTGJsVBZz76tWbesLe7cQZ5KHXUFz7/bYC1LHD8uhG1pUx/+NUiFf7mtCg=="}
