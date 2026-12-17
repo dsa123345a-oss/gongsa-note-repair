@@ -1,11 +1,11 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.2.4",
-  "notice": "기존 버전은 업데이트를 받은 뒤 정상 종료하면 현재 Windows 계정에 설치형으로 자동 전환됩니다. 공구 자료와 PC 승인 정보를 유지하고, 바탕화면에 바로가기를 만듭니다. 설치 준비 화면에서 멈추거나 바로가기 확인 오류가 뜨는 문제를 수정했습니다. 공구 관리, 설계서 저장, 사진대지 기능을 개선하고 작은 화면에서 전체 해제 시 목록이 움직이던 문제를 수정했습니다. 처음 사용하는 PC에서는 설치 파일을 한 번 실행해 주세요.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.4-onefile/gongsa-note-repair.exe",
-  "sha256": "d9e2d83d07b05e14d8c96f20ba647323e569867a0c8574a655f1d69cd22fa38f",
-  "size": 58071782,
+  "latest_version": "0.2.5",
+  "notice": "공사 생성·확정 때마다 업체명을 확인합니다. 저장 위치는 변경으로, 등록한 공통 양식은 교체로 바꿀 수 있습니다. 서류로 출력할 때 급수설비 표기를 바로잡았습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.5-onefile/gongsa-note-repair.exe",
+  "sha256": "0dc1fbf85d43e43317589f074066a07ef72d7601db71b04bb11d5bc533d80744",
+  "size": 58075295,
   "signing_key": "repair-01",
   "distribution": "setup-v1",
-  "signature": "hgchWQprR4qJfwM33rexJFoDPgzyg7flvNW0HTaiDxq79ZVRD+2mUcJ3UgSzt9ckdKODDj0JK1zU3azM+HorAw=="
+  "signature": "lNno5piRR1cJJZgYUfGl4BUPLdiwlRWkUIUKKtKJPvU5CMgozlzh6VYANUJp0k2L9CN8mJX13dC48vJoPgSoAQ=="
 }
