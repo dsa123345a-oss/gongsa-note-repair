@@ -1,11 +1,11 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.2.10",
-  "notice": "엑셀 내보내기 파일을 115%로 엽니다. 전체 공사 폴더 저장이 완료되면 설계와 착공 서류가 들어 있는 공사 폴더가 자동으로 열립니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.10-onefile/gongsa-note-repair.exe",
-  "sha256": "6d627a2dadcb11d2cd68b030fdfc85f3192ecdf4c64834b9f95c2024e8d91fdf",
-  "size": 58208546,
+  "latest_version": "0.2.11",
+  "notice": "폐기물 출발지 자동 설정과 월별 단가 업데이트를 추가했습니다. 저장 전 공구별 수량 차이를 확인하고 설계설명서를 한글(HWPX)로 저장할 수 있습니다. 공사 폴더 저장 후 직접 작성할 서류를 안내합니다. 전송 설정에서 추가 전송 항목을 선택할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.11-onefile/gongsa-note-repair.exe",
+  "sha256": "68b9f51beceb3a4840d141cc60a2d00d36311950929a50d5c2c105777f368862",
+  "size": 58226614,
   "signing_key": "repair-01",
   "distribution": "setup-v1",
-  "signature": "jp/k7w5krj9Wldq+2Te7YxirIBEUsuVwiRjOrm/Bg59wsxLkJPZzTQBJSn/IjC1cXuzv08lGt65LeQMFLYghBA=="
+  "signature": "LWWVBP1cnLoEBRakV++mZWi1Ara3OfbpunZu5RJT/wDIeVXHKfBPtkOYbEsYmxgpelrYKLeg6j7gV4r8aRhhAA=="
 }
