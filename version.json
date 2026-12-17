@@ -1,1 +1,11 @@
-{"product": "gongsa-note-repair", "latest_version": "0.2.6", "notice": "승락사항(HWP)과 울진군 통합 서약서(HWPX)를 기본으로 제공합니다. 이전 기본 서약서는 업데이트 후 새로 만드는 착공 서류에서 ‘광주시에 보고’가 ‘울진군에 보고’로 바뀝니다. 별도로 수정한 양식과 이미 만든 공사 폴더는 유지됩니다.", "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.6-onefile/gongsa-note-repair.exe", "sha256": "3085f3c7fa8922e161069435576fed194fcbcbc347fac68b61e47a00bec0ebf5", "size": 58202909, "signing_key": "repair-01", "distribution": "setup-v1", "signature": "+FUen2a1ViOQQgmy/nVMfSStThv/UTGJsVBZz76tWbesLe7cQZ5KHXUFz7/bYC1LHD8uhG1pUx/+NUiFf7mtCg=="}
+{
+  "product": "gongsa-note-repair",
+  "latest_version": "0.2.8",
+  "notice": "같은 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 권한은 프로그램별로 유지됩니다. 공구 관리와 전체 공사 폴더 저장을 개선했습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.8-onefile/gongsa-note-repair.exe",
+  "sha256": "8f4b61c4b3c5113faf4cffd16a6b0a157c5329768c96dd642ce493c4dce2e2e4",
+  "size": 58208978,
+  "signing_key": "repair-01",
+  "distribution": "setup-v1",
+  "signature": "jtlM9yMVU+E3/Ms/fqGIISMxJdzMO5DK9/3PVW6R22YG6ICcaiXCvXhCiigPERodC5DhUl7S+0zrA0WN/wMsAA=="
+}
