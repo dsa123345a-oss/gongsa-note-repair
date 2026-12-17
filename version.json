@@ -1,10 +1,11 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.1.32",
-  "notice": "회사 PC의 Windows 인증서 설정으로 승인, 업무 관리실, 대화, 위치도, AI 분석과 자동 업데이트 연결을 확인합니다. 승인이 연결되지 않으면 실패 단계와 오류 코드를 표시합니다. HTTPS와 업데이트 서명 검증은 유지됩니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.1.32-onefile/gongsa-note-repair.exe",
-  "sha256": "4ee5827e7844a59da7b3173748837bd09f2c10f2e2ee9a37c0aa44e0f0819ac5",
-  "size": 68504421,
+  "latest_version": "0.2.4",
+  "notice": "기존 버전은 업데이트를 받은 뒤 정상 종료하면 현재 Windows 계정에 설치형으로 자동 전환됩니다. 공구 자료와 PC 승인 정보를 유지하고, 바탕화면에 바로가기를 만듭니다. 설치 준비 화면에서 멈추거나 바로가기 확인 오류가 뜨는 문제를 수정했습니다. 공구 관리, 설계서 저장, 사진대지 기능을 개선하고 작은 화면에서 전체 해제 시 목록이 움직이던 문제를 수정했습니다. 처음 사용하는 PC에서는 설치 파일을 한 번 실행해 주세요.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.4-onefile/gongsa-note-repair.exe",
+  "sha256": "d9e2d83d07b05e14d8c96f20ba647323e569867a0c8574a655f1d69cd22fa38f",
+  "size": 58071782,
   "signing_key": "repair-01",
-  "signature": "ikgv/uJyWObiq3WOj65xoDSEUJ4lC8ftv182r3N351Bv8rw2/tTbhyhvmGlhNJSfU1jQYApPgZK9n93PIwT+Cg=="
+  "distribution": "setup-v1",
+  "signature": "hgchWQprR4qJfwM33rexJFoDPgzyg7flvNW0HTaiDxq79ZVRD+2mUcJ3UgSzt9ckdKODDj0JK1zU3azM+HorAw=="
 }
