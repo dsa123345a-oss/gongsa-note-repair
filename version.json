@@ -1,11 +1,11 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.2.8",
-  "notice": "같은 PC에서 업무 프로그램 5종의 PC 코드를 공유합니다. 승인 권한은 프로그램별로 유지됩니다. 공구 관리와 전체 공사 폴더 저장을 개선했습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.8-onefile/gongsa-note-repair.exe",
-  "sha256": "8f4b61c4b3c5113faf4cffd16a6b0a157c5329768c96dd642ce493c4dce2e2e4",
-  "size": 58208978,
+  "latest_version": "0.2.10",
+  "notice": "엑셀 내보내기 파일을 115%로 엽니다. 전체 공사 폴더 저장이 완료되면 설계와 착공 서류가 들어 있는 공사 폴더가 자동으로 열립니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.10-onefile/gongsa-note-repair.exe",
+  "sha256": "6d627a2dadcb11d2cd68b030fdfc85f3192ecdf4c64834b9f95c2024e8d91fdf",
+  "size": 58208546,
   "signing_key": "repair-01",
   "distribution": "setup-v1",
-  "signature": "jtlM9yMVU+E3/Ms/fqGIISMxJdzMO5DK9/3PVW6R22YG6ICcaiXCvXhCiigPERodC5DhUl7S+0zrA0WN/wMsAA=="
+  "signature": "jp/k7w5krj9Wldq+2Te7YxirIBEUsuVwiRjOrm/Bg59wsxLkJPZzTQBJSn/IjC1cXuzv08lGt65LeQMFLYghBA=="
 }
