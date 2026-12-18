@@ -1,11 +1,11 @@
 {
   "product": "gongsa-note-repair",
-  "latest_version": "0.2.11",
-  "notice": "폐기물 출발지 자동 설정과 월별 단가 업데이트를 추가했습니다. 저장 전 공구별 수량 차이를 확인하고 설계설명서를 한글(HWPX)로 저장할 수 있습니다. 공사 폴더 저장 후 직접 작성할 서류를 안내합니다. 전송 설정에서 추가 전송 항목을 선택할 수 있습니다.",
-  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.11-onefile/gongsa-note-repair.exe",
-  "sha256": "68b9f51beceb3a4840d141cc60a2d00d36311950929a50d5c2c105777f368862",
-  "size": 58226614,
+  "latest_version": "0.2.13",
+  "notice": "공구 한 개를 선택하면 자동 공사명에서 「등」을 뺍니다. 완료된 공사는 모든 공구와 수정 이력을 함께 휴지통으로 옮기고 복원할 수 있습니다. 저장한 폴더와 서류는 유지됩니다. 파일 전송 등록 오류는 전송 설정에서 확인할 수 있습니다.",
+  "download_url": "https://github.com/dsa123345a-oss/gongsa-note-repair/releases/download/v0.2.13-onefile/gongsa-note-repair.exe",
+  "sha256": "1dd4d23f5a5f98347cfb6eac385643e456ce6059dd97b4ba69a50beca7f8b8c7",
+  "size": 58229335,
   "signing_key": "repair-01",
   "distribution": "setup-v1",
-  "signature": "LWWVBP1cnLoEBRakV++mZWi1Ara3OfbpunZu5RJT/wDIeVXHKfBPtkOYbEsYmxgpelrYKLeg6j7gV4r8aRhhAA=="
+  "signature": "trskppEr7T85iYYjAiumXjQMh2abM/BJZUFa2NJlzK6Sd3RV9o4KuAcxZ9cCwLHpW77VLjnwDmwtCKhhIBlSAQ=="
 }
